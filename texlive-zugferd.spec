@@ -1,5 +1,5 @@
 %global tl_name zugferd
-%global tl_revision 79618
+%global tl_revision 79761
 
 Name:		texlive-%{tl_name}
 Epoch:		1
